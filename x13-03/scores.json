@@ -1410,6 +1410,11 @@
         }
       ],
       "collected_at": "2026-11-19T04:18:52Z"
+    },
+    "hw10": {
+      "type": "individual",
+      "entries": [],
+      "collected_at": "2026-12-03T05:50:56Z"
     }
   }
 }
