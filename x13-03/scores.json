@@ -1413,8 +1413,109 @@
     },
     "hw10": {
       "type": "individual",
-      "entries": [],
-      "collected_at": "2026-12-03T05:50:56Z"
+      "entries": [
+        {
+          "owner": "Lucadaalv",
+          "email": "la2794a@american.edu",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "x13-03",
+              "assignment_type": "individual",
+              "owner": "lucadaalv",
+              "submission": "submit/2026-12-10T02-59-25Z-72d85f3",
+              "commit": "https://github.com/DATA-413-613-26F/x13-03-hw10-lucadaalv/commit/72d85f310b16b2af842dd384c59bc6e90085865e",
+              "release": "https://github.com/DATA-413-613-26F/x13-03-hw10-lucadaalv/releases/tag/submit%2F2026-12-10T02-59-25Z-72d85f3",
+              "review": "https://github.com/DATA-413-613-26F/x13-03-hw10-lucadaalv/compare/2fb384726d05ab5cd2cd63a1a3339ebb0ee742ce...72d85f310b16b2af842dd384c59bc6e90085865e",
+              "datetime": "2026-12-10T02:59:23Z",
+              "graded_at": "2026-12-10T02:59:53Z",
+              "score": 0,
+              "max-score": 0,
+              "tests": [],
+              "submitted_by": {
+                "username": "Lucadaalv",
+                "id": 255221034
+              }
+            }
+          ]
+        },
+        {
+          "owner": "AbbyNolan66",
+          "email": "an8152a@student.american.edu",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "x13-03",
+              "assignment_type": "individual",
+              "owner": "abbynolan66",
+              "submission": "submit/2026-12-09T22-57-03Z-663d678",
+              "commit": "https://github.com/DATA-413-613-26F/x13-03-hw10-abbynolan66/commit/663d67847a11b4fffa132b10d1d0128938d05a3a",
+              "release": "https://github.com/DATA-413-613-26F/x13-03-hw10-abbynolan66/releases/tag/submit%2F2026-12-09T22-57-03Z-663d678",
+              "review": "https://github.com/DATA-413-613-26F/x13-03-hw10-abbynolan66/compare/f279df2f5e1dc33d404aacb7e1ed22eef9bac522...663d67847a11b4fffa132b10d1d0128938d05a3a",
+              "datetime": "2026-12-09T22:57:00Z",
+              "graded_at": "2026-12-09T22:57:40Z",
+              "score": 0,
+              "max-score": 0,
+              "tests": [],
+              "submitted_by": {
+                "username": "AbbyNolan66",
+                "id": 323689870
+              }
+            }
+          ]
+        },
+        {
+          "owner": "gabbyeleazwong",
+          "email": "gw3173a@american.edu",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "x13-03",
+              "assignment_type": "individual",
+              "owner": "gabbyeleazwong",
+              "submission": "submit/2026-12-08T02-59-52Z-71b6088",
+              "commit": "https://github.com/DATA-413-613-26F/x13-03-hw10-gabbyeleazwong/commit/71b60883ec985ef7b7a94a0949f9891b477fa63a",
+              "release": "https://github.com/DATA-413-613-26F/x13-03-hw10-gabbyeleazwong/releases/tag/submit%2F2026-12-08T02-59-52Z-71b6088",
+              "review": "https://github.com/DATA-413-613-26F/x13-03-hw10-gabbyeleazwong/compare/568f323eccccc4ee8015f57aa3943b27de823401...71b60883ec985ef7b7a94a0949f9891b477fa63a",
+              "datetime": "2026-12-08T02:59:50Z",
+              "graded_at": "2026-12-08T03:00:23Z",
+              "score": 0,
+              "max-score": 0,
+              "tests": [],
+              "submitted_by": {
+                "username": "gabbyeleazwong",
+                "id": 323736386
+              }
+            }
+          ]
+        },
+        {
+          "owner": "SophieWillemse",
+          "email": "sophie.willemse@ziggo.nl",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "x13-03",
+              "assignment_type": "individual",
+              "owner": "sophiewillemse",
+              "submission": "submit/2026-12-10T01-24-35Z-91d82fc",
+              "commit": "https://github.com/DATA-413-613-26F/x13-03-hw10-sophiewillemse/commit/91d82fc7231eb1ab6f655da1f9b8e388395e28b7",
+              "release": "https://github.com/DATA-413-613-26F/x13-03-hw10-sophiewillemse/releases/tag/submit%2F2026-12-10T01-24-35Z-91d82fc",
+              "review": "https://github.com/DATA-413-613-26F/x13-03-hw10-sophiewillemse/compare/59f0a3a09189d39eace6ad21d74ee1cba9b0a621...91d82fc7231eb1ab6f655da1f9b8e388395e28b7",
+              "datetime": "2026-12-10T01:24:32Z",
+              "graded_at": "2026-12-10T01:25:09Z",
+              "score": 0,
+              "max-score": 0,
+              "tests": [],
+              "submitted_by": {
+                "username": "SophieWillemse",
+                "id": 325833548
+              }
+            }
+          ]
+        }
+      ],
+      "collected_at": "2026-12-15T04:00:34Z"
     }
   }
 }
